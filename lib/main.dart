@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:space_app/screens/home_screen/home_screen.dart';
+import 'package:space_app/screens/planet_screen/planet_details.dart';
 import 'package:space_app/screens/planet_screen/planet_screen.dart';
 import 'package:space_app/screens/splash_screen/splash_screen.dart';
 
@@ -19,6 +20,7 @@ class SpaceApp extends StatelessWidget {
         SplashScreen.routeName:(_)=> SplashScreen(),
         HomeScreen.routeName:(_)=> HomeScreen(),
         PlanetScreen.routeName:(_)=> PlanetScreen(),
+        PlanetDetails.routeName:(_)=> PlanetDetails(),
       },
 
 
